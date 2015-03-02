@@ -14,4 +14,5 @@ Common Issues
 * correct indenting and spacing
 * don't use divs
 * before blocks don't need each (set to that by default)
+* correct semantics for form mark up (I have a feeling this is an issue in Bookmark manager too)
 
