@@ -3,6 +3,7 @@ Common Issues
 
 * unused files +
 * read over your pull request before finishing. the final process should be reading the created pull request and making changes that are seen before sending it to us, as otherwise we waste time going over indentation, comments, and unnecessary files +++
+* correct semantics for form mark up (I have a feeling this is an issue in Bookmark manager too) - specifically using a for attribute in labels (mozilla's guide)[https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/How_to_structure_an_HTML_form] ++++
 * update README to indicate install process for other developers
 * avoid old should rspec syntax
 * RSpec features scenarios (need some examples of what we think is best)
