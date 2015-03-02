@@ -2,6 +2,7 @@ Common Issues
 ==============
 
 * unused files +
+* read over your pull request before finishing. the final process should be reading the created pull request and making changes that are seen before sending it to us, as otherwise we waste time going over indentation, comments, and unnecessary files +++
 * update README to indicate install process for other developers
 * avoid old should rspec syntax
 * RSpec features scenarios (need some examples of what we think is best)
@@ -13,3 +14,4 @@ Common Issues
 * correct indenting and spacing
 * don't use divs
 * before blocks don't need each (set to that by default)
+
