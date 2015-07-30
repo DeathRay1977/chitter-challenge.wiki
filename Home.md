@@ -22,3 +22,4 @@ Common Issues
 * dead code in comments
 * ensure test related stuff in test group, e.g. capybara
 * support files in spec_helper
+* gnarly helper methods. Check out: https://gist.github.com/ptolemybarnes/2dfda607b85d01e113b0
